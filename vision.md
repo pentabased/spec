@@ -27,7 +27,7 @@ the full system has four distinct roles:
 - **display** - shows rendered panels to participants; knows nothing about documents
 
 these four roles can be bundled or separated in different ways depending on context:
-- for local development: 7oom bundles loom + plaza; sp5n bundles wheel + display
+- for local development: tiraz bundles loom + plaza; charkha bundles wheel + display
 - for a public installation: wheels are handheld devices; the loom runs on a server; the plaza is shared infrastructure; the display is a large shared screen
 - for archival: a plaza can outlive any particular loom and its screeds can be re-woven by future looms
 
@@ -49,14 +49,14 @@ the loom accepts input threads from any number of wheels and all authors are pee
 
 there are two kinds of wheel distinguished by input granularity not by who is using them:
 
-- **keyboard wheels** stream bends one petal at a time with a shuttle cursor tracking position and scope — suited to physical keyboards, touch surfaces, gestural input
-- **token wheels** operate on the document tree with position-addressed operations at neem or phrase granularity — suited to computational agents, dictation systems, or any input source that naturally produces words and sentences
+- **shuttle wheels** stream bends one petal at a time with a shuttle cursor tracking position and scope — suited to physical keyboards, touch surfaces, gestural input
+- **splice wheels** operate on the document tree with position-addressed operations at neem or phrase granularity — suited to computational agents, dictation systems, or any input source that naturally produces words and sentences
 
-a human could use a token wheel (e.g. dictation) and an animal could use a keyboard wheel — the wheel type is about the input device not the nature of the participant
+a human could use a splice wheel (e.g. dictation) and an animal could use a shuttle wheel — the wheel type is about the input device not the nature of the participant
 
 in the longer term the system aims to support other kinds of persons (cetaceans, corvids, canines) via wheels designed for their particular modes of expression
 
-the working display shows each author's editing pane side by side — keyboard-wheel panes show the shuttle cursor while token-wheel panes do not — and authors can access each other's panes like scratch buffers
+the working display shows each author's editing pane side by side — shuttle-wheel panes show the shuttle cursor while splice-wheel panes do not — and authors can access each other's panes like scratch buffers
 
 ## documents as public infrastructure
 
