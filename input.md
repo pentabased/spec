@@ -185,10 +185,10 @@ all consonant phonemes map to a single petal glyph while some vowel phonemes are
 ```
         (beat)             | -
  '      alice's            | *
-AA      odd     AA D       | ah
+AA      odd     AA D       | aw
+AO      ought   AO T       | aw
 AE      at      AE T       | a
 AH      hut     HH AH T    | µ
-AO      ought   AO T       | aw
 AW      cow     K AW       | 0w
 AY      hide    HH AY D    | ay
 UH      hood    HH UH D    | µh
